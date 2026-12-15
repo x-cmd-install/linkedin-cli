@@ -14,14 +14,14 @@ x install linkedin-cli
 
 ## Code insight
 
-Total: **16,287** lines of code across **178** files in the top 5 languages.
+Total: **16,493** lines of code across **183** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 8,621 | 51 | 1,375 | 170 |
+| TypeScript | 8,827 | 51 | 1,409 | 175 |
 | Json | 7,560 | 0 | 0 | 3 |
 | JavaScript | 106 | 0 | 11 | 3 |
-| Markdown | 0 | 883 | 400 | 2 |
+| Markdown | 0 | 915 | 419 | 2 |
 
 ## Source
 
@@ -35,18 +35,18 @@ Total: **16,287** lines of code across **178** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 82
+- **Releases**: 0 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 83
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-15 | 0 | 3 | 0 | 0 | 0 | 13 |
-| 90d | 2026-09-15 | 0 | 5 | 0 | 0 | 0 | 21 |
-| last180d | 2026-06-17 | 0 | 9 | 0 | 0 | 0 | 50 |
-| 360d | 2025-12-19 | 0 | 9 | 0 | 0 | 0 | 73 |
-| last720d | 2024-12-24 | 0 | 9 | 0 | 0 | 0 | 82 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-16 | 0 | 2 | 0 | 0 | 0 | 14 |
+| 90d | 2026-09-16 | 0 | 5 | 0 | 0 | 0 | 22 |
+| last180d | 2026-06-18 | 0 | 9 | 0 | 0 | 0 | 51 |
+| 360d | 2025-12-20 | 0 | 9 | 0 | 0 | 0 | 74 |
+| last720d | 2024-12-25 | 0 | 9 | 0 | 0 | 0 | 83 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for linkedin-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:10:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T18:58:27Z._
