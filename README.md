@@ -14,11 +14,11 @@ x install linkedin-cli
 
 ## Code insight
 
-Total: **16,517** lines of code across **183** files in the top 5 languages.
+Total: **16,519** lines of code across **183** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 8,851 | 51 | 1,409 | 175 |
+| TypeScript | 8,853 | 51 | 1,409 | 175 |
 | Json | 7,560 | 0 | 0 | 3 |
 | JavaScript | 106 | 0 | 11 | 3 |
 | Markdown | 0 | 921 | 422 | 2 |
@@ -35,18 +35,18 @@ Total: **16,517** lines of code across **183** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 84
+- **Releases**: 0 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 85
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-31 | 0 | 2 | 0 | 0 | 0 | 13 |
-| 90d | 2026-10-01 | 0 | 5 | 0 | 0 | 0 | 20 |
-| last180d | 2026-07-03 | 0 | 9 | 0 | 0 | 0 | 45 |
-| 360d | 2026-01-04 | 0 | 9 | 0 | 0 | 0 | 75 |
-| last720d | 2025-01-09 | 0 | 9 | 0 | 0 | 0 | 84 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-11-01 | 0 | 2 | 0 | 0 | 0 | 14 |
+| 90d | 2026-10-02 | 0 | 4 | 0 | 0 | 0 | 21 |
+| last180d | 2026-07-04 | 0 | 9 | 0 | 0 | 0 | 46 |
+| 360d | 2026-01-05 | 0 | 9 | 0 | 0 | 0 | 76 |
+| last720d | 2025-01-10 | 0 | 9 | 0 | 0 | 0 | 85 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for linkedin-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:33:45Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:35:54Z._
